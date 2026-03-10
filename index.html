@@ -65,7 +65,9 @@
 }
 </script>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+KR:wght@200;300;400&family=DM+Mono:wght@300&display=swap" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Syne:wght@400;600;700&family=Noto+Sans+KR:wght@200;300;400&family=Space+Mono&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -78,7 +80,8 @@
   --line:rgba(212,168,75,0.18);
 }
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--white);font-family:'Noto Sans KR',sans-serif;font-weight:300;overflow-x:hidden;cursor:none}
+body{background:var(--bg);color:var(--white);font-family:'Noto Sans KR',sans-serif;font-weight:300;overflow-x:hidden}
+@media(pointer:fine){body{cursor:none}}
 
 /* noise */
 body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:0.03;
@@ -127,7 +130,7 @@ transition:all 0.35s cubic-bezier(0.4,0,0.2,1);transform-origin:center}
 .mob-menu ul li button{
   display:block;width:100%;padding:16px 60px;
   background:none;border:none;cursor:pointer;
-  font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,6vw,2.6rem);
+  font-family:'Syne',sans-serif;font-size:clamp(1.8rem,6vw,2.6rem);
   font-weight:300;letter-spacing:0.12em;color:rgba(250,248,242,0.4);
   transform:translateY(30px);opacity:0;
   transition:transform 0.5s cubic-bezier(0.4,0,0.2,1), opacity 0.5s, color 0.3s, letter-spacing 0.3s;
@@ -138,12 +141,13 @@ transition:all 0.35s cubic-bezier(0.4,0,0.2,1);transform-origin:center}
 .mob-menu ul li:nth-child(3) button{transition-delay:0.15s}
 .mob-menu ul li:nth-child(4) button{transition-delay:0.20s}
 .mob-menu ul li:nth-child(5) button{transition-delay:0.25s}
+.mob-menu ul li:nth-child(6) button{transition-delay:0.30s}
 .mob-menu ul li button:hover,.mob-menu ul li button.active{color:var(--gold2);letter-spacing:0.22em}
 .mob-menu-line{width:1px;height:50px;background:var(--line);margin:28px auto}
 .mob-menu-info{text-align:center;opacity:0;transform:translateY(20px);
 transition:all 0.5s 0.35s}
 .mob-menu.open .mob-menu-info{opacity:1;transform:translateY(0)}
-.mob-menu-info p{font-family:'DM Mono',monospace;font-size:0.55rem;
+.mob-menu-info p{font-family:'Space Mono',monospace;font-size:0.55rem;
 letter-spacing:0.2em;color:rgba(250,248,242,0.22);line-height:2.2}
 .nav-tabs li button.active{border-bottom:1px solid var(--gold)}
 
@@ -155,8 +159,8 @@ main{position:relative;z-index:1;padding-top:60px}
 
 /* HERO */
 .hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden}
-.hero-tag{font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.6em;color:var(--gold3);text-transform:uppercase;margin-bottom:24px;animation:fi 1s ease 0.3s both}
-.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,11vw,9.5rem);font-weight:300;line-height:0.95;letter-spacing:0.06em;
+.hero-tag{font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:0.6em;color:var(--gold3);text-transform:uppercase;margin-bottom:24px;animation:fi 1s ease 0.3s both}
+.hero-title{font-family:'Syne',sans-serif;font-size:clamp(4rem,11vw,9.5rem);font-weight:700;line-height:0.95;letter-spacing:0.06em;
 background:linear-gradient(160deg,var(--gold2) 0%,var(--gold) 50%,var(--gold3) 100%);
 -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
 animation:fi 1.2s ease 0.5s both}
@@ -167,8 +171,8 @@ animation:fi 1.2s ease 0.5s both}
 /* SECTION UTILS */
 .sec{padding:110px 52px}
 .sec-inner{max-width:1160px;margin:0 auto}
-.eyebrow{font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.5em;color:var(--gold);text-transform:uppercase;margin-bottom:18px}
-.ttl{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.8rem);font-weight:300;line-height:1.15;
+.eyebrow{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.5em;color:var(--gold);text-transform:uppercase;margin-bottom:18px}
+.ttl{font-family:'Syne',sans-serif;font-size:clamp(2.2rem,4vw,3.8rem);font-weight:600;line-height:1.15;
 background:linear-gradient(135deg,var(--gold2),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .body-t{font-size:0.88rem;line-height:2.1;color:rgba(250,248,242,0.55);font-weight:300}
 .divider{width:32px;height:1px;background:var(--gold);margin:22px 0}
@@ -183,13 +187,13 @@ background:linear-gradient(135deg,var(--gold2),var(--gold));-webkit-background-c
 background-image:linear-gradient(rgba(212,168,75,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(212,168,75,0.05) 1px,transparent 1px);
 background-size:40px 40px}
 .iph::after{content:attr(data-l);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rgba(212,168,75,0.35)}
+font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rgba(212,168,75,0.35)}
 
 /* VIDEO PH */
 .vph{background:rgba(212,168,75,0.03);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .vph-inner{text-align:center}
 .vph-play{width:60px;height:60px;border:1px solid rgba(212,168,75,0.4);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:var(--gold)}
-.vph-label{font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.3em;color:rgba(212,168,75,0.4)}
+.vph-label{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.3em;color:rgba(212,168,75,0.4)}
 
 /* ABOUT */
 .about-hero{display:grid;grid-template-columns:1fr 1fr;min-height:520px}
@@ -197,7 +201,7 @@ font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rg
 .about-r{height:520px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:1px}
 .stat{background:var(--bg);padding:40px 32px}
-.stat-n{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:300;color:var(--gold);line-height:1}
+.stat-n{font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:700;color:var(--gold);line-height:1}
 .stat-l{font-size:0.68rem;letter-spacing:0.25em;color:rgba(250,248,242,0.35);margin-top:8px;text-transform:uppercase}
 
 /* SERVICES */
@@ -205,7 +209,7 @@ font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rg
 .svc{background:var(--bg);padding:44px 36px;border-top:2px solid transparent;transition:border-color 0.3s,background 0.3s;cursor:default}
 .svc:hover{background:rgba(212,168,75,0.04);border-color:var(--gold)}
 .svc-icon{font-size:1.8rem;margin-bottom:22px;display:block}
-.svc-title{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:400;color:var(--gold2);margin-bottom:14px}
+.svc-title{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:400;color:var(--gold2);margin-bottom:14px}
 .svc-desc{font-size:0.8rem;line-height:1.95;color:rgba(250,248,242,0.45)}
 
 /* PORTFOLIO CATEGORY CARDS */
@@ -214,9 +218,9 @@ font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rg
 .port-cat-card:hover{background:rgba(212,168,75,0.04)}
 .port-cat-img{height:320px}
 .port-cat-info{padding:44px 40px;display:flex;flex-direction:column;justify-content:flex-end}
-.port-cat-title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--white);line-height:1.2;margin-bottom:14px}
+.port-cat-title{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:600;color:var(--white);line-height:1.2;margin-bottom:14px}
 .port-cat-desc{font-size:0.8rem;line-height:1.9;color:var(--dim)}
-.port-cat-more{margin-top:24px;font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.22em;color:var(--gold);border-bottom:1px solid var(--gold3);padding-bottom:3px;width:fit-content;transition:letter-spacing 0.3s}
+.port-cat-more{margin-top:24px;font-family:'Space Mono',monospace;font-size:0.62rem;letter-spacing:0.22em;color:var(--gold);border-bottom:1px solid var(--gold3);padding-bottom:3px;width:fit-content;transition:letter-spacing 0.3s}
 .port-cat-card:hover .port-cat-more{letter-spacing:0.32em}
 
 
@@ -224,31 +228,38 @@ font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:rg
 .contact-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 60px)}
 .ct-left{background:linear-gradient(135deg,#0d0a1a,#04030a);padding:100px 72px;display:flex;flex-direction:column;justify-content:space-between}
 .ct-info{display:flex;flex-direction:column;gap:28px;margin-top:52px}
-.ct-label{font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.4em;color:var(--gold3);margin-bottom:6px}
+.ct-label{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.4em;color:var(--gold3);margin-bottom:6px}
 .ct-val{font-size:0.86rem;color:rgba(250,248,242,0.6);line-height:1.7}
 .ct-right{background:rgba(255,255,255,0.02);border-left:1px solid var(--line);padding:100px 72px}
-.fg{margin-top:26px}
-.fl{display:block;font-size:0.65rem;letter-spacing:0.25em;color:rgba(250,248,242,0.35);margin-bottom:8px}
-.fi,.fsel,.fta{width:100%;padding:12px 0;background:transparent;border:none;border-bottom:1px solid rgba(212,168,75,0.2);
-font-family:'Noto Sans KR',sans-serif;font-size:0.86rem;color:var(--white);outline:none;transition:border-color 0.3s;appearance:none}
-.fi::placeholder,.fta::placeholder{color:rgba(250,248,242,0.2)}
-.fsel option{background:#0a0714;color:var(--white)}
-.fi:focus,.fsel:focus,.fta:focus{border-color:var(--gold)}
-.fta{resize:none;height:100px}
-.frow{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.sbtn{margin-top:40px;padding:16px 44px;background:var(--gold);color:var(--bg);font-family:'Noto Sans KR',sans-serif;font-size:0.75rem;letter-spacing:0.22em;border:none;cursor:pointer;transition:all 0.3s}
-.sbtn:hover{background:var(--gold2);transform:translateY(-1px)}
-.fnote{font-size:0.68rem;color:rgba(250,248,242,0.25);margin-top:14px;line-height:1.7}
-
 /* FOOTER */
 footer{background:#020108;border-top:1px solid var(--line);padding:52px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
 .flogo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:0.3em;color:var(--gold)}
-.fcopy{font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.15em;color:rgba(250,248,242,0.2)}
+.fcopy{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.15em;color:rgba(250,248,242,0.2)}
 
 /* STYLE BADGE */
 .style-badge{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);
-background:var(--gold);color:var(--bg);font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.2em;
+background:var(--gold);color:var(--bg);font-family:'Space Mono',monospace;font-size:0.65rem;letter-spacing:0.2em;
 padding:10px 28px;z-index:200;pointer-events:none}
+
+/* NEWS */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:52px}
+.news-card{background:var(--bg);padding:36px 32px;display:flex;flex-direction:column;gap:14px;text-decoration:none;border-top:2px solid transparent;transition:border-color 0.3s,background 0.3s;position:relative}
+.news-card:hover{background:rgba(212,168,75,0.04);border-color:var(--gold)}
+.news-meta{display:flex;justify-content:space-between;align-items:center}
+.news-source{font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.25em;color:var(--gold)}
+.news-date{font-family:'Space Mono',monospace;font-size:0.52rem;letter-spacing:0.08em;color:rgba(250,248,242,0.25)}
+.news-title{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:400;color:var(--white);line-height:1.5;flex:1}
+.news-desc{font-size:0.78rem;line-height:1.85;color:var(--dim)}
+.news-more{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.2em;color:var(--gold3);margin-top:4px;transition:color 0.3s,letter-spacing 0.3s}
+.news-card:hover .news-more{color:var(--gold);letter-spacing:0.3em}
+
+/* prefers-reduced-motion */
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .hero-tag,.hero-title,.hero-sub{animation:none;opacity:1}
+  .hero-line{animation:none}
+  .panel{animation:none}
+}
 
 /* ===================== RESPONSIVE ===================== */
 
@@ -292,6 +303,9 @@ padding:10px 28px;z-index:200;pointer-events:none}
   /* CONTACT */
   .contact-grid{grid-template-columns:1fr 1fr !important}
 
+  /* NEWS */
+  .news-grid{grid-template-columns:1fr 1fr}
+
   /* FOOTER */
   footer{flex-direction:column;gap:14px;text-align:center;padding:40px 28px}
   footer > div{text-align:center}
@@ -299,9 +313,6 @@ padding:10px 28px;z-index:200;pointer-events:none}
 
 /* 모바일 (600px 이하) */
 @media(max-width:600px){
-
-  /* 커서 숨기기 */
-  #cur, #cur2{display:none}
 
   /* NAV - 모바일에서만 햄버거 */
   nav{padding:0 20px;height:52px}
@@ -350,6 +361,10 @@ padding:10px 28px;z-index:200;pointer-events:none}
   .port-cat-img{height:200px}
   .port-cat-info{padding:28px 24px}
 
+  /* NEWS */
+  .news-grid{grid-template-columns:1fr}
+  .news-card{padding:28px 20px}
+
   /* CONTACT */
   .contact-grid{grid-template-columns:1fr !important}
   .contact-grid > div{padding:32px 24px !important}
@@ -383,6 +398,7 @@ padding:10px 28px;z-index:200;pointer-events:none}
     <li><button data-p="about">회사 소개</button></li>
     <li><button data-p="service">사업 분야</button></li>
     <li><button data-p="portfolio">포트폴리오</button></li>
+    <li><button data-p="news">소식</button></li>
     <li><button data-p="contact">문의하기</button></li>
   </ul>
   <button class="hbg" id="hbg" aria-label="메뉴 열기">
@@ -397,6 +413,7 @@ padding:10px 28px;z-index:200;pointer-events:none}
     <li><button data-p="about">회사 소개</button></li>
     <li><button data-p="service">사업 분야</button></li>
     <li><button data-p="portfolio">포트폴리오</button></li>
+    <li><button data-p="news">소식</button></li>
     <li><button data-p="contact">문의하기</button></li>
   </ul>
   <div class="mob-menu-line"></div>
@@ -423,7 +440,7 @@ padding:10px 28px;z-index:200;pointer-events:none}
       <div class="vph-inner">
         <div class="vph-play">▶</div>
         <div class="vph-label">videos/showreel.mp4</div>
-        <div style="font-family:'DM Mono',monospace;font-size:0.52rem;letter-spacing:0.2em;color:rgba(212,168,75,0.25);margin-top:8px">쇼릴 영상 영역 (autoplay · loop · muted)</div>
+        <div style="font-family:'Space Mono',monospace;font-size:0.52rem;letter-spacing:0.2em;color:rgba(212,168,75,0.25);margin-top:8px">쇼릴 영상 영역 (autoplay · loop · muted)</div>
       </div>
     </div>
   </div>
@@ -448,7 +465,7 @@ padding:10px 28px;z-index:200;pointer-events:none}
     <div class="about-l">
       <div>
         <div class="eyebrow" style="color:rgba(212,168,75,0.7)">About Luminalie</div>
-        <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:300;line-height:1.1;color:var(--white)">빛으로<br/>세상을 밝히다</h1>
+        <h1 style="font-family:'Syne',sans-serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:600;line-height:1.1;color:var(--white)">빛으로<br/>세상을 밝히다</h1>
         <p style="font-size:0.88rem;line-height:2.1;color:var(--dim);margin-top:22px;max-width:400px">루미나리에는 대한민국 최고의 빛 축제 전문 기업입니다. 루미나리에, 프로젝션 매핑, LED 미디어 아트를 통해 공간과 사람을 잇는 특별한 빛의 경험을 만들어왔습니다.</p>
       </div>
     </div>
@@ -472,6 +489,43 @@ padding:10px 28px;z-index:200;pointer-events:none}
       <div>
         <!-- ★ 교체: <img src="images/about/story.jpg"> -->
         <div class="iph rv" style="height:380px" data-l="images/about/story.jpg"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 루미나리에란? 설명 섹션 -->
+  <div class="sec" style="background:#020108">
+    <div class="sec-inner">
+      <div class="eyebrow rv">What is Luminarie</div>
+      <h2 class="ttl rv">루미나리에란?</h2>
+      <div class="divider rv"></div>
+
+      <!-- 어원 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:56px">
+        <div>
+          <div class="eyebrow rv" style="margin-bottom:12px">Etymology</div>
+          <h3 class="rv" style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:600;color:var(--white);margin-bottom:16px">어원과 의미</h3>
+          <p class="body-t rv">이탈리아어 <em style="color:var(--gold);font-style:normal">luminary</em>(빛을 발하는 것)와 <em style="color:var(--gold);font-style:normal">luminant</em>(발광체)에서 유래한 단어입니다. 한국어로는 '빛 축제' 또는 '빛 조형물'로 번역되며, 수백 개의 LED 구조물이 만들어내는 황홀한 빛의 세계를 의미합니다.</p>
+        </div>
+        <div>
+          <div class="eyebrow rv" style="margin-bottom:12px">Origin · 16C Italy</div>
+          <h3 class="rv" style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:600;color:var(--white);margin-bottom:16px">16세기 이탈리아에서 시작</h3>
+          <p class="body-t rv">루미나리에의 기원은 16세기 이탈리아 나폴리 왕국의 왕실 행렬 장식에서 찾을 수 있습니다. 이후 종교적 성인을 기념하는 축제로 발전하며 남부 이탈리아 전역에 퍼져나갔고, 불을 밝힌 수천 개의 구조물이 밤거리를 가득 채우는 독자적인 예술 형식으로 정착했습니다.</p>
+        </div>
+      </div>
+
+      <!-- 고베 루미나리에 + 현대 기술 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:60px;border-top:1px solid var(--line);padding-top:52px">
+        <div>
+          <div class="eyebrow rv" style="margin-bottom:12px">Kobe Luminarie · Since 1995</div>
+          <h3 class="rv" style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:600;color:var(--white);margin-bottom:16px">고베 루미나리에</h3>
+          <p class="body-t rv">1995년 한신·아와지 대지진으로 상처받은 고베 시민들을 위로하기 위해 시작된 행사입니다. 이탈리아 장인이 제작한 아치형 조형물이 도심을 수놓으며 큰 감동을 주었고, 이후 매년 12월 초 개최되어 연 300만 명 이상이 방문하는 일본 대표 빛 축제로 자리매김했습니다.</p>
+        </div>
+        <div>
+          <div class="eyebrow rv" style="margin-bottom:12px">Modern Technology</div>
+          <h3 class="rv" style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:600;color:var(--white);margin-bottom:16px">LED · ICT 기술로의 진화</h3>
+          <p class="body-t rv">전통적으로 백열전구를 사용하던 루미나리에는 현대에 들어 고효율 LED와 ICT 기술을 접목하며 새롭게 진화했습니다. 루미나리에(LART Co., Ltd.)는 이 전통의 정수를 한국에 최초로 소개하고, 자체 개발한 LED LAMP·SOCKET과 인터랙티브 제어 시스템으로 빛 축제의 새 기준을 세워왔습니다.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -628,6 +682,80 @@ padding:10px 28px;z-index:200;pointer-events:none}
 </div>
 
 <!-- NEWS -->
+<div class="panel" id="p-news">
+  <div class="sec" style="padding-top:100px;min-height:calc(100vh - 60px)">
+    <div class="sec-inner">
+      <div class="eyebrow rv">Press</div>
+      <h2 class="ttl rv">언론 보도</h2>
+      <div class="divider rv"></div>
+      <p class="body-t rv" style="max-width:540px">루미나리에의 빛 축제가 만들어낸 이야기들을 언론에서 전합니다. 2026 롯데 루미나리에 잠실 현장 보도입니다.</p>
+
+      <div class="news-grid">
+
+        <a href="https://www.newspim.com/news/view/20260204000216" class="news-card rv" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">뉴스핌</span>
+            <span class="news-date">2026.02.04</span>
+          </div>
+          <div class="news-title">롯데월드타워 물들인 27만개 불빛…롯데百 잠실, '2026 루미나리에' 개최</div>
+          <p class="news-desc">롯데월드타워 야외 잔디광장 월드파크에서 2월 7일~3월 8일까지. 27만 개의 LED 조명과 음악이 어우러진 대형 빛 축제.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+        <a href="https://www.thetrippick.com/news/articleView.html?idxno=2836" class="news-card rv" style="transition-delay:0.08s" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">여행픽</span>
+            <span class="news-date">2026.02</span>
+          </div>
+          <div class="news-title">2026 롯데 루미나리에, 잠실에 켜지는 27만 개의 소망의 빛… 행사 규모 3배 확대</div>
+          <p class="news-desc">'Wish Shines On' 테마로 17m 돔·63m 십자형 터널·16m 타워 구성. 지난해 대비 규모 3배 이상 확대.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+        <a href="https://dailian.co.kr/news/view/1615796/" class="news-card rv" style="transition-delay:0.16s" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">데일리안</span>
+            <span class="news-date">2026.03</span>
+          </div>
+          <div class="news-title">"비수기 2월에 490만명 몰렸다"…'롯데 루미나리에'가 바꾼 잠실</div>
+          <p class="news-desc">단 한 달의 행사로 490만 명의 방문객을 유치. 잠실 상권의 비수기 공식을 깨며 서울의 새로운 겨울 명소로.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+        <a href="https://www.seoul.co.kr/news/economy/2026/02/11/20260211500395" class="news-card rv" style="transition-delay:0.08s" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">서울신문</span>
+            <span class="news-date">2026.02.11</span>
+          </div>
+          <div class="news-title">'화려한 빛장식과 함께' 2026 롯데 루미나리에 개최</div>
+          <p class="news-desc">이탈리아 전통 루미나리에 기법과 ICT LED 기술을 결합한 화려한 빛의 향연. 누구나 무료로 관람 가능한 야외 빛 축제.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+        <a href="https://www.asiatoday.co.kr/kn/view.php?key=20260302010000254" class="news-card rv" style="transition-delay:0.16s" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">아시아투데이</span>
+            <span class="news-date">2026.03.02</span>
+          </div>
+          <div class="news-title">잠실은 지금 '빛 축제' 열풍…롯데월드타워, 27만 개 조명에 들썩</div>
+          <p class="news-desc">2월 내내 잠실 일대를 뒤덮은 빛 축제 열풍. 주말마다 수만 명이 몰리며 서울 최대 규모 겨울 빛 축제로 자리매김.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+        <a href="https://www.hankyung.com/amp/2026030238101" class="news-card rv" style="transition-delay:0.24s" target="_blank" rel="noopener noreferrer">
+          <div class="news-meta">
+            <span class="news-source">한국경제</span>
+            <span class="news-date">2026.03.02</span>
+          </div>
+          <div class="news-title">인파 북적이는 잠실 빛의 축제</div>
+          <p class="news-desc">주말마다 수만 명이 몰리는 인기 행사. 롯데월드타워 야외 광장을 황금빛으로 물들인 루미나리에의 현장 기록.</p>
+          <span class="news-more">기사 보기 →</span>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- CONTACT -->
 <div class="panel" id="p-contact">
@@ -643,13 +771,13 @@ padding:10px 28px;z-index:200;pointer-events:none}
         <div class="rv" style="background:var(--bg);padding:52px 48px;border-top:2px solid var(--gold)">
           <div class="eyebrow" style="margin-bottom:12px">Address</div>
           <div>
-            <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:8px">KOREA</div>
-            <div style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:var(--white);line-height:1.5;margin-bottom:6px">경기도 안산시 단원구<br/>산단로 278. 205호</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:8px">KOREA</div>
+            <div style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:400;color:var(--white);line-height:1.5;margin-bottom:6px">경기도 안산시 단원구<br/>산단로 278. 205호</div>
             <div class="body-t">(우) 15433 반월하이테크벨리</div>
           </div>
           <div style="margin-top:24px;padding-top:24px;border-top:1px solid var(--line)">
-            <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:8px">CHINA</div>
-            <div style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:300;color:var(--white);line-height:1.6">广东省中山市古镇镇德胜路</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:8px">CHINA</div>
+            <div style="font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:400;color:var(--white);line-height:1.6">广东省中山市古镇镇德胜路</div>
           </div>
         </div>
 
@@ -657,23 +785,23 @@ padding:10px 28px;z-index:200;pointer-events:none}
           <div class="eyebrow" style="margin-bottom:12px">Phone</div>
           <div style="display:flex;flex-direction:column;gap:14px;margin-top:8px">
             <div>
-              <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">KOREA — TEL</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--white)">031-493-8829</div>
+              <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">KOREA — TEL</div>
+              <div style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:400;color:var(--white)">031-493-8829</div>
             </div>
             <div>
-              <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">KOREA — MOBILE</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--white)">010-4086-8898</div>
+              <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">KOREA — MOBILE</div>
+              <div style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:400;color:var(--white)">010-4086-8898</div>
             </div>
             <div>
-              <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">CHINA — MOBILE</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--white)">+86-139-1015-8173</div>
+              <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">CHINA — MOBILE</div>
+              <div style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:400;color:var(--white)">+86-139-1015-8173</div>
             </div>
           </div>
         </div>
 
         <div class="rv" style="background:var(--bg);padding:52px 48px;transition-delay:0.1s">
           <div class="eyebrow" style="margin-bottom:12px">Email</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--white);margin-bottom:8px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5c2f34353a2830293135323d2e35391c3b313d3530723f3331">[email&#160;protected]</a></div>
+          <div style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:400;color:var(--white);margin-bottom:8px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5c2f34353a2830293135323d2e35391c3b313d3530723f3331">[email&#160;protected]</a></div>
           <div class="body-t">이메일로 프로젝트 개요를 보내주시면<br/>빠르게 검토 후 연락드립니다.</div>
         </div>
 
@@ -681,17 +809,18 @@ padding:10px 28px;z-index:200;pointer-events:none}
           <div class="eyebrow" style="margin-bottom:12px">Website</div>
           <div style="display:flex;flex-direction:column;gap:14px;margin-top:8px">
             <div>
-              <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">LUMINARIE</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:var(--white)">www.luminalie.com</div>
+              <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">LUMINARIE</div>
+              <div style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:400;color:var(--white)">www.luminalie.com</div>
             </div>
             <div>
-              <div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">LART CO., LTD</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:var(--white)">www.Lart.co.kr</div>
+              <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold3);margin-bottom:4px">LART CO., LTD</div>
+              <div style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:400;color:var(--white)">www.Lart.co.kr</div>
             </div>
           </div>
         </div>
 
       </div>
+
     </div>
   </div>
 </div>
@@ -701,90 +830,154 @@ padding:10px 28px;z-index:200;pointer-events:none}
 <footer>
   <div class="flogo">LUMINALIE</div>
   <div style="text-align:center">
-    <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;color:rgba(250,248,242,0.35);margin-bottom:6px">
+    <div style="font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;color:rgba(250,248,242,0.35);margin-bottom:6px">
       LART CO., LTD &nbsp;|&nbsp; 경기도 안산시 단원구 산단로 278. 205호 (우)15433
     </div>
-    <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;color:rgba(250,248,242,0.2)">
+    <div style="font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;color:rgba(250,248,242,0.2)">
       TEL 031-493-8829 &nbsp;|&nbsp; Mobile 010-4086-8898 &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6013080906140c150d090e0112090520070d01090c4e030f0d">[email&#160;protected]</a>
     </div>
   </div>
   <div class="fcopy">COPYRIGHT © 1998 Lart co., Ltd. ALL RIGHTS RESERVED</div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-// cursor
-const c=document.getElementById('cur'),c2=document.getElementById('cur2');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
-(function loop(){c.style.left=mx+'px';c.style.top=my+'px';rx+=(mx-rx)*0.13;ry+=(my-ry)*0.13;c2.style.left=rx+'px';c2.style.top=ry+'px';requestAnimationFrame(loop)})();
+<script>
+// ── 터치 디바이스 감지 ──
+const isTouch = window.matchMedia('(pointer:coarse)').matches;
+const prefersReduced = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// particle canvas
-const cv=document.getElementById('cv');
-const ctx=cv.getContext('2d');
-let W,H,stars=[],particles=[];
-function resize(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight}
-resize();window.addEventListener('resize',()=>{resize();init()});
-function init(){
-  stars=Array.from({length:200},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+0.2,a:Math.random(),s:Math.random()*0.008+0.002,ph:Math.random()*Math.PI*2}));
-  particles=Array.from({length:80},()=>newP());
+// ── 커서 (마우스 전용) ──
+const c = document.getElementById('cur'), c2 = document.getElementById('cur2');
+let mx = window.innerWidth/2, my = window.innerHeight/2;
+let rx = mx, ry = my;
+if (!isTouch) {
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  (function curLoop() {
+    c.style.left = mx + 'px'; c.style.top = my + 'px';
+    rx += (mx - rx) * 0.13; ry += (my - ry) * 0.13;
+    c2.style.left = rx + 'px'; c2.style.top = ry + 'px';
+    requestAnimationFrame(curLoop);
+  })();
+} else {
+  c.style.display = 'none';
+  c2.style.display = 'none';
 }
-function newP(){return{x:Math.random()*W,y:H+20,vx:(Math.random()-0.5)*0.5,vy:-(Math.random()*0.6+0.2),r:Math.random()*2+0.3,life:1,decay:Math.random()*0.003+0.001}}
-let t=0,gx=window.innerWidth/2,gy=window.innerHeight/2;
-document.addEventListener('mousemove',e=>{gx=e.clientX;gy=e.clientY});
-(function loop2(){
-  ctx.clearRect(0,0,W,H);
-  // vignette
-  const vg=ctx.createRadialGradient(W/2,H*.4,0,W/2,H*.4,Math.max(W,H)*.7);
-  vg.addColorStop(0,'rgba(180,130,50,0.04)');vg.addColorStop(1,'rgba(4,3,10,0.5)');
-  ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
-  // mouse glow
-  const mg=ctx.createRadialGradient(gx,gy,0,gx,gy,200);
-  mg.addColorStop(0,'rgba(212,168,75,0.06)');mg.addColorStop(1,'transparent');
-  ctx.fillStyle=mg;ctx.fillRect(0,0,W,H);
-  // stars
-  stars.forEach(s=>{s.a=0.2+0.8*Math.abs(Math.sin(t*s.s+s.ph));ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(212,168,75,${s.a*0.6})`;ctx.fill()});
-  // particles
-  particles.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.life-=p.decay;if(p.life<=0||p.y<-10)Object.assign(p,newP(),{x:Math.random()*W,y:H+10});ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(212,168,75,${p.life*0.4})`;ctx.fill()});
-  t++;requestAnimationFrame(loop2);
-})();
+
+// ── 파티클 캔버스 ──
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+let W, H, stars = [], particles = [];
+function resize() { W = cv.width = window.innerWidth; H = cv.height = window.innerHeight; }
+resize();
+window.addEventListener('resize', () => { resize(); init(); });
+function init() {
+  stars = Array.from({length: isTouch ? 120 : 200}, () => ({
+    x: Math.random()*W, y: Math.random()*H,
+    r: Math.random()*1.2+0.2, a: Math.random(),
+    s: Math.random()*0.008+0.002, ph: Math.random()*Math.PI*2
+  }));
+  if (!isTouch) {
+    particles = Array.from({length: 80}, () => newP());
+  }
+}
+function newP() {
+  return {x: Math.random()*W, y: H+20, vx: (Math.random()-0.5)*0.5,
+          vy: -(Math.random()*0.6+0.2), r: Math.random()*2+0.3,
+          life: 1, decay: Math.random()*0.003+0.001};
+}
+// glow 좌표: 마우스 또는 터치 추적
+let gx = window.innerWidth/2, gy = window.innerHeight/2;
+if (!isTouch) {
+  document.addEventListener('mousemove', e => { gx = e.clientX; gy = e.clientY; });
+} else {
+  document.addEventListener('touchmove', e => {
+    gx = e.touches[0].clientX; gy = e.touches[0].clientY;
+  }, {passive: true});
+}
+
+let t = 0;
+if (!prefersReduced) {
+  (function loop2() {
+    // 백그라운드 탭이면 드로잉 스킵
+    if (!document.hidden) {
+      ctx.clearRect(0, 0, W, H);
+      // 비네트
+      const vg = ctx.createRadialGradient(W/2, H*.4, 0, W/2, H*.4, Math.max(W,H)*.7);
+      vg.addColorStop(0, 'rgba(180,130,50,0.04)');
+      vg.addColorStop(1, 'rgba(4,3,10,0.5)');
+      ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+      // 마우스/터치 글로우
+      const mg = ctx.createRadialGradient(gx, gy, 0, gx, gy, 200);
+      mg.addColorStop(0, 'rgba(212,168,75,0.06)');
+      mg.addColorStop(1, 'transparent');
+      ctx.fillStyle = mg; ctx.fillRect(0, 0, W, H);
+      // 별
+      stars.forEach(s => {
+        s.a = 0.2 + 0.8 * Math.abs(Math.sin(t * s.s + s.ph));
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI*2);
+        ctx.fillStyle = `rgba(212,168,75,${s.a*0.6})`; ctx.fill();
+      });
+      // 파티클 (데스크탑 전용)
+      if (!isTouch) {
+        particles.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.life -= p.decay;
+          if (p.life <= 0 || p.y < -10) Object.assign(p, newP(), {x: Math.random()*W, y: H+10});
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+          ctx.fillStyle = `rgba(212,168,75,${p.life*0.4})`; ctx.fill();
+        });
+      }
+      t++;
+    }
+    requestAnimationFrame(loop2);
+  })();
+}
 init();
 
-// tabs
-function sw(id){
-  // 데스크탑 탭 active
-  document.querySelectorAll('.nav-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.p===id));
-  // 모바일 탭 active
-  document.querySelectorAll('.mob-menu button').forEach(b=>b.classList.toggle('active',b.dataset.p===id));
-  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));
-  window.scrollTo({top:0,behavior:'smooth'});
-  // 모바일 메뉴 닫기
+// ── 탭 전환 ──
+const TABS = ['home','about','service','portfolio','news','contact'];
+function sw(id) {
+  document.querySelectorAll('.nav-tabs button').forEach(b => b.classList.toggle('active', b.dataset.p === id));
+  document.querySelectorAll('.mob-menu button').forEach(b => b.classList.toggle('active', b.dataset.p === id));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + id));
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  history.replaceState(null, '', id === 'home' ? location.pathname : '#' + id);
   closeMobMenu();
-  setTimeout(()=>{document.querySelectorAll('.panel.on .rv').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<window.innerHeight)el.classList.add('in')})},80);
+  setTimeout(() => {
+    document.querySelectorAll('.panel.on .rv').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) el.classList.add('in');
+    });
+  }, 80);
 }
-document.querySelectorAll('.nav-tabs button').forEach(b=>b.addEventListener('click',()=>sw(b.dataset.p)));
+document.querySelectorAll('.nav-tabs button').forEach(b => b.addEventListener('click', () => sw(b.dataset.p)));
 
-// 햄버거 메뉴
-const hbg=document.getElementById('hbg');
-const mobMenu=document.getElementById('mobMenu');
-function closeMobMenu(){
+// ── 햄버거 메뉴 ──
+const hbg = document.getElementById('hbg');
+const mobMenu = document.getElementById('mobMenu');
+function closeMobMenu() {
   hbg.classList.remove('open');
   mobMenu.classList.remove('open');
-  document.body.style.overflow='';
+  document.body.style.overflow = '';
 }
-hbg.addEventListener('click',()=>{
-  const isOpen=mobMenu.classList.toggle('open');
-  hbg.classList.toggle('open',isOpen);
-  document.body.style.overflow=isOpen?'hidden':'';
+hbg.addEventListener('click', () => {
+  const isOpen = mobMenu.classList.toggle('open');
+  hbg.classList.toggle('open', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
 });
-document.querySelectorAll('.mob-menu button').forEach(b=>b.addEventListener('click',()=>sw(b.dataset.p)));
+document.querySelectorAll('.mob-menu button').forEach(b => b.addEventListener('click', () => sw(b.dataset.p)));
 
-// portfolio filter
-// scroll reveal
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:0.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// ── 스크롤 리빌 ──
+const io = new IntersectionObserver(e => e.forEach(x => {
+  if (x.isIntersecting) x.target.classList.add('in');
+}), {threshold: 0.1});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
-// init first panel reveals
-setTimeout(()=>document.querySelectorAll('.panel.on .rv').forEach(el=>el.classList.add('in')),100);
+// ── 초기 탭: URL 해시 또는 홈 ──
+const initHash = location.hash.slice(1);
+if (TABS.includes(initHash)) {
+  sw(initHash);
+} else {
+  setTimeout(() => document.querySelectorAll('.panel.on .rv').forEach(el => el.classList.add('in')), 100);
+}
 </script>
 </body>
 </html>

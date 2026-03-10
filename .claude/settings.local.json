@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.luminalie.com)",
+      "WebFetch(domain:webcache.googleusercontent.com)",
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:timetravel.mementoweb.org)",
+      "WebFetch(domain:www.lart.co.kr)",
+      "WebFetch(domain:steemit.com)",
+      "WebFetch(domain:brunch.co.kr)",
+      "WebFetch(domain:www.shift.co.kr)",
+      "WebFetch(domain:www.jobplanet.co.kr)",
+      "WebFetch(domain:www.thetrippick.com)"
+    ]
+  }
+}

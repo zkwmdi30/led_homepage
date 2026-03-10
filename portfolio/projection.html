@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>프로젝션 매핑 갤러리 | LUMINALIE · LART Co., Ltd.</title>
 <meta name="description" content="루미나리에 프로젝션 매핑, 미디어 파사드, 포그스크린, 공중입체영상 사례 갤러리."/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+KR:wght@200;300;400&family=DM+Mono:wght@300&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Syne:wght@400;600;700&family=Noto+Sans+KR:wght@200;300;400&family=Space+Mono&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#04030a;--gold:#d4a84b;--gold2:#f0cc7a;--gold3:#8a6520;--white:#faf8f2;--dim:rgba(250,248,242,0.55);--line:rgba(212,168,75,0.18)}
@@ -17,13 +17,13 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
 #cv{position:fixed;inset:0;z-index:0;pointer-events:none}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;background:rgba(4,3,10,0.95);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:0 52px;border-bottom:1px solid var(--line)}
 .logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;letter-spacing:0.3em;color:var(--gold);font-weight:300;text-decoration:none}
-.nav-back{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.22em;color:var(--dim);text-decoration:none;transition:color 0.3s}
+.nav-back{font-family:'Space Mono',monospace;font-size:0.62rem;letter-spacing:0.22em;color:var(--dim);text-decoration:none;transition:color 0.3s}
 .nav-back:hover{color:var(--gold)}
 .nav-back::before{content:'← '}
 .page-hero{padding:140px 52px 80px;position:relative;z-index:1}
 .page-hero-inner{max-width:1160px;margin:0 auto}
-.eyebrow{font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.45em;color:rgba(212,168,75,0.6);text-transform:uppercase;margin-bottom:16px}
-.ttl{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,4rem);font-weight:300;line-height:1.1;color:var(--white)}
+.eyebrow{font-family:'Space Mono',monospace;font-size:0.58rem;letter-spacing:0.45em;color:rgba(212,168,75,0.6);text-transform:uppercase;margin-bottom:16px}
+.ttl{font-family:'Syne',sans-serif;font-size:clamp(2.4rem,5vw,4rem);font-weight:600;line-height:1.1;color:var(--white)}
 .divider{width:48px;height:1px;background:var(--gold);margin:28px 0}
 .body-t{font-size:0.86rem;line-height:2;color:var(--dim)}
 .gallery-wrap{max-width:1160px;margin:0 auto;padding:0 52px 100px;position:relative;z-index:1}
@@ -32,7 +32,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;background:rgba(
 .tech-section{margin-bottom:60px;border-top:1px solid var(--line);padding-top:52px}
 .tech-section:first-child{border-top:none;padding-top:0}
 .tech-header{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-bottom:32px}
-.tech-title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--white);margin-bottom:12px}
+.tech-title{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:600;color:var(--white);margin-bottom:12px}
 .tech-desc{font-size:0.82rem;line-height:2;color:var(--dim)}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line)}
 .g-card{position:relative;overflow:hidden;cursor:pointer;background:var(--bg)}
@@ -40,12 +40,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;background:rgba(
 .g-card:hover .g-img{transform:scale(1.04)}
 .g-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(4,3,10,0.85),transparent 50%);opacity:0;transition:opacity 0.35s;display:flex;align-items:flex-end;padding:20px}
 .g-card:hover .g-overlay{opacity:1}
-.g-label{font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold)}
+.g-label{font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.3em;color:var(--gold)}
 .iph{background:rgba(212,168,75,0.04);border:1px dashed rgba(212,168,75,0.15);display:flex;align-items:center;justify-content:center;position:relative;width:100%;aspect-ratio:1/1}
-.iph::after{content:attr(data-l);font-family:'DM Mono',monospace;font-size:0.45rem;color:rgba(212,168,75,0.3);letter-spacing:0.1em;text-align:center;padding:8px;word-break:break-all}
+.iph::after{content:attr(data-l);font-family:'Space Mono',monospace;font-size:0.45rem;color:rgba(212,168,75,0.3);letter-spacing:0.1em;text-align:center;padding:8px;word-break:break-all}
 footer{background:#020108;border-top:1px solid var(--line);padding:40px 52px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
 .flogo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:0.3em;color:var(--gold)}
-.fcopy{font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.12em;color:rgba(250,248,242,0.2)}
+.fcopy{font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.12em;color:rgba(250,248,242,0.2)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity 0.7s ease,transform 0.7s ease}
 .rv.in{opacity:1;transform:none}
 @media(max-width:900px){nav{padding:0 24px}.page-hero{padding:120px 24px 60px}.gallery-wrap{padding:0 24px 80px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.tech-header{grid-template-columns:1fr}footer{flex-direction:column;gap:12px;text-align:center;padding:32px 24px}}
@@ -56,8 +56,8 @@ footer{background:#020108;border-top:1px solid var(--line);padding:40px 52px;dis
 <div id="cur"></div><div id="cur2"></div><canvas id="cv"></canvas>
 
 <nav>
-  <a class="logo" href="../index.html">LUMINALIE</a>
-  <a class="nav-back" href="../index.html">포트폴리오로 돌아가기</a>
+  <a class="logo" href="../index.html#home">LUMINALIE</a>
+  <a class="nav-back" href="../index.html#portfolio">포트폴리오로 돌아가기</a>
 </nav>
 
 <div class="page-hero">
@@ -109,7 +109,7 @@ footer{background:#020108;border-top:1px solid var(--line);padding:40px 52px;dis
 
 <footer>
   <div class="flogo">LUMINALIE</div>
-  <div style="text-align:center"><div style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.12em;color:rgba(250,248,242,0.25)">LART CO., LTD &nbsp;|&nbsp; 031-493-8829 &nbsp;|&nbsp; shiftluminarie@gmail.com</div></div>
+  <div style="text-align:center"><div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:0.12em;color:rgba(250,248,242,0.25)">LART CO., LTD &nbsp;|&nbsp; 031-493-8829 &nbsp;|&nbsp; shiftluminarie@gmail.com</div></div>
   <div class="fcopy">COPYRIGHT © 1998 Lart co., Ltd.</div>
 </footer>
 
